@@ -1,0 +1,13 @@
+[project]
+name = "mlrepo"
+version = "0.1.0"
+dependencies = [
+    "torch",
+    "numpy",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

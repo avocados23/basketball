@@ -1,0 +1,6 @@
+*__pycache__
+test_footage
+test_footage_results
+src/mlrepo/models/weights
+*.DS_Store
+*.mp4
